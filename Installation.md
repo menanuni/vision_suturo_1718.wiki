@@ -23,4 +23,4 @@ At this point, you should be good to go.
 * roslaunch freenect_launch roslaunch freenect_launch freenect-registered-xyzrgb.launch OR ALTERNATIVELY roslaunch vision vision_kinect.launch
 
 ## Save files
-rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points
+* rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points
