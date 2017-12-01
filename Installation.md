@@ -15,3 +15,10 @@ Add the following to your bashrc (or zshrc):
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
 * Use "catkin build object_detection" to build the message dependencies beforehand.
 * Use "catkin build" to build everything else as well.
+
+## Using Kinect
+* sudo apt install ros-indigo-freenect-launch freenect libfreenect-bin
+* roslaunch freenect_launch roslaunch freenect_launch freenect-registered-xyzrgb.launch OR ALTERNATIVELY roslaunch vision vision_kinect.launch
+
+## Save files
+rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points
