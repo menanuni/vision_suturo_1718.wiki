@@ -1,2 +1,2 @@
-- Installation of vision_suturo_1718
+- [Installation](https://github.com/menanuni/vision_suturo_1718/wiki/Installation)
 - Service usage
