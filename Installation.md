@@ -16,6 +16,8 @@ Add the following to your bashrc (or zshrc):
 * Use "catkin build object_detection" to build the message dependencies beforehand.
 * Use "catkin build" to build everything else as well.
 
+At this point, you should be good to go.
+
 ## Using Kinect
 * sudo apt install ros-indigo-freenect-launch freenect libfreenect-bin
 * roslaunch freenect_launch roslaunch freenect_launch freenect-registered-xyzrgb.launch OR ALTERNATIVELY roslaunch vision vision_kinect.launch
