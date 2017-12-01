@@ -11,3 +11,11 @@ This starts gazebo as well.
 ## vision_main/objectPose
 * Uses [objectInfo.srv](https://github.com/menanuni/msgs_suturo_1718/blob/master/vision_msgs/srv/objectInfo.srv)
 * Doesn't take arguments; returns a bool about whether an object which was found is standing or lying, as well as a string for further information.
+## rosservice
+You can manually call services using
+
+`rosservice call vision_main/objectInfo`
+
+or
+
+`rosservice call vision_main/objectPose`
