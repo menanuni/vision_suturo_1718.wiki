@@ -10,6 +10,7 @@ Add the following to your bashrc (or zshrc):
 * export GAZEBO_RESOURCE_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/worlds  
 
 # Setup
+* Use "sudo apt-get install ros-indigo-pr2-simulator" to install gazebo
 * Clone the following packages into the src folder of a [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace):
     * [vision_suturo_1718](https://github.com/menanuni/vision_suturo_1718) (this package)
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
