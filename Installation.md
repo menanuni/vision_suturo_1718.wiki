@@ -21,7 +21,8 @@ At this point, you should be good to go.
 
 ## Using Kinect
 * sudo apt install ros-indigo-freenect-launch freenect libfreenect-bin
-* roslaunch freenect_launch roslaunch freenect_launch freenect-registered-xyzrgb.launch OR ALTERNATIVELY roslaunch vision vision_kinect.launch
+*  roslaunch freenect_launch freenect-registered-xyzrgb.launch
+* (Optional) roslaunch vision vision_kinect.launch
 
 ## Save files
 * rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points
