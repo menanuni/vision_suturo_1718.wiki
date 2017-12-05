@@ -12,9 +12,13 @@ Add the following to your bashrc (or zshrc):
 
 # Setup
 * Use "sudo apt-get install ros-indigo-pr2-simulator" to install gazebo. To update gazebo to 2.2.6, do:
+
 `sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
+
 `wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
+
 `sudo apt-get update`
+
 * Clone the following packages into the src folder of a [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace):
     * [vision_suturo_1718](https://github.com/menanuni/vision_suturo_1718) (this package)
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
