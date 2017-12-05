@@ -2,6 +2,7 @@
 * Ubuntu 14.04
 * [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [Catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
+* Gazebo 2.2.6
 
 # .bashrc
 Add the following to your bashrc (or zshrc):
@@ -10,7 +11,10 @@ Add the following to your bashrc (or zshrc):
 * export GAZEBO_RESOURCE_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/worlds  
 
 # Setup
-* Use "sudo apt-get install ros-indigo-pr2-simulator" to install gazebo
+* Use "sudo apt-get install ros-indigo-pr2-simulator" to install gazebo. To update gazebo to 2.2.6, do:
+`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
+`wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
+`sudo apt-get update`
 * Clone the following packages into the src folder of a [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace):
     * [vision_suturo_1718](https://github.com/menanuni/vision_suturo_1718) (this package)
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
