@@ -15,7 +15,7 @@ This starts gazebo as well.
 ## rosservice
 You can manually call services using
 
-`rosservice call vision_main/objectInfo`
+`rosservice call vision_main/objectPoint`
 
 or
 
