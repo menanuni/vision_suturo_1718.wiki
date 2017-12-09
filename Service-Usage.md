@@ -1,13 +1,3 @@
-# Introduction
-After bulding, to start the simulation with vision_main node (and gazebo):
-
-`roslaunch vision vision_main_sim.launch`
-
-start simulation without vision node:
-
-`roslaunch vision vision_main_pr2_sim_only.launch`
-
-
 # Services
 ## vision_main/objectPoint
 * Uses [VisObjectInfo.srv](https://github.com/menanuni/msgs_suturo_1718/blob/master/object_detection/srv/VisObjectInfo.srv)
