@@ -35,4 +35,4 @@ At this point, you should be good to go.
 * (Optional) `roslaunch vision vision_kinect.launch`
 
 ## Save files
-* 'rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points'
+* `rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/point`
