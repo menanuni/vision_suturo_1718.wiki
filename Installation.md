@@ -2,7 +2,7 @@
 * Ubuntu 14.04
 * [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [Catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
-* Gazebo 2.2.6
+* Gazebo 2.2.x
 
 # .bashrc
 Add the following to your bashrc (or zshrc):
