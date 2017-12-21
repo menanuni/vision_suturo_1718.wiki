@@ -11,9 +11,7 @@ Add the following to your bashrc (or zshrc):
 * export GAZEBO_RESOURCE_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/worlds  
 
 # Setup
-* Install gazebo: 
-
-`sudo apt-get install ros-indigo-pr2-simulator`
+* Install gazebo: `sudo apt-get install ros-indigo-pr2-simulator`
 
 * If problems occur, update gazebo to 2.2.6:
 
