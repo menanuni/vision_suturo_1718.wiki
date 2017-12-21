@@ -11,7 +11,11 @@ Add the following to your bashrc (or zshrc):
 * export GAZEBO_RESOURCE_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/worlds  
 
 # Setup
-* Use "sudo apt-get install ros-indigo-pr2-simulator" to install gazebo. To update gazebo to 2.2.6, do:
+* Install gazebo: 
+
+'sudo apt-get install ros-indigo-pr2-simulator'
+
+* If problems occur, update gazebo to 2.2.6:
 
 `sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
 
@@ -28,9 +32,9 @@ Add the following to your bashrc (or zshrc):
 At this point, you should be good to go.
 
 ## Using Kinect
-* sudo apt install ros-indigo-freenect-launch freenect libfreenect-bin
-*  roslaunch freenect_launch freenect-registered-xyzrgb.launch
-* (Optional) roslaunch vision vision_kinect.launch
+* 'sudo apt install ros-indigo-freenect-launch freenect libfreenect-bin'
+*  'roslaunch freenect_launch freenect-registered-xyzrgb.launch'
+* (Optional) 'roslaunch vision vision_kinect.launch'
 
 ## Save files
-* rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points
+* 'rosrun pcl_ros pointcloud_to_pcd input:=/camera/depth_registered/points'
