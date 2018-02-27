@@ -1,10 +1,9 @@
 # Services
-## suturo_vision/objectClusters
-* Uses [GetObjectClouds.srv](https://github.com/menanuni/msgs_suturo_1718/blob/master/vision_msgs/srv/GetObjectsClouds.srv).
-* returns a [ObjectClouds.msg](https://github.com/menanuni/msgs_suturo_1718/blob/master/vision_msgs/msg/ObjectClouds.msg).
+## vision_suturo/objects_information
+* Uses [objects.srv](https://github.com/menanuni/msgs_suturo_1718/blob/master/vision_msgs/srv/objects.srv).
+* returns a [ObjectsInfo.msg](https://github.com/menanuni/msgs_suturo_1718/blob/master/vision_msgs/msg/ObjectsInfo.msg).
 * Doesn't take arguments
 
-## rosservice
-You can manually call services using
+## Call Service
 
-`rosservice call suturo_vision/objectClusters
+`rosservice call vision_suturo/objects_information`
