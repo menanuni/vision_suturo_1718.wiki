@@ -8,7 +8,6 @@
 Add the following to your bashrc (or zshrc):
 * export KINECT1=true  
 * export GAZEBO_MODEL_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/models  
-* export GAZEBO_RESOURCE_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/worlds  
 
 # Setup
 * Install gazebo: `sudo apt-get install ros-indigo-pr2-simulator`
