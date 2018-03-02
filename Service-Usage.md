@@ -12,3 +12,4 @@
 ## Call Service
 
 `rosservice call vision_suturo/objects_information`
+`rosservice call vision_suturo/objects_poses`
