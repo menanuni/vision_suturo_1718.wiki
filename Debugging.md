@@ -6,4 +6,5 @@
 * Start `rviz`
 * Press "Add"
 * In the "By topic" tab, choose "vision_suturo/visualization_cloud"
+
 If you can't find the topic in rviz, the node isn't running properly. If objects are missing, try to rearrange them and then recall the service.
