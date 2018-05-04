@@ -22,6 +22,12 @@ Add the following to your bashrc (or zshrc):
 
 `sudo apt-get update`
 
+* Install OpenCV 3.3.0
+    * mkdir build
+    * cd build/    
+    * cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D FORCE_VTK=ON -D WITH_TBB=ON -D WITH_V4L=ON -D WITH_QT=ON -D WITH_OPENGL=ON -D WITH_CUBLAS=ON -D CUDA_NVCC_FLAGS="-D_FORCE_INLINES" -D WITH_GDAL=ON -D WITH_XINE=ON -D BUILD_EXAMPLES=ON ..
+    * make -j $(($(nproc) + 1))
+
 * Clone the following packages into the src folder of a [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace):
     * [vision_suturo_1718](https://github.com/menanuni/vision_suturo_1718) (this package)
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
