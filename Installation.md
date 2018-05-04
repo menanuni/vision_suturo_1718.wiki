@@ -2,12 +2,14 @@
 * Ubuntu 14.04
 * [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [Catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
+* OpenCV 3.3.0
 * Gazebo 2.2.x
 
 # .bashrc
 Add the following to your bashrc (or zshrc):
 * export KINECT1=true  
 * export GAZEBO_MODEL_PATH=${HOME}/catkin_ws/vision_suturo_1718/vision/models  
+* export PATH=$PATH:the/path/to/your/opencv-3.3.0/build/bin
 
 # Setup
 * Install gazebo: `sudo apt-get install ros-indigo-pr2-simulator`
