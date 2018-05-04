@@ -16,11 +16,11 @@ Add the following to your bashrc (or zshrc):
 
 * If problems occur, update gazebo to 2.2.6:
 
-`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
+    *`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
 
-`wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
+    *`wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
 
-`sudo apt-get update`
+    *`sudo apt-get update`
 
 * Install OpenCV 3.3.0
     * `mkdir build`
