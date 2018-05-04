@@ -2,7 +2,7 @@
 * Ubuntu 14.04
 * [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [Catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
-* OpenCV 3.3.0
+* [OpenCV 3.3.0](https://github.com/opencv/opencv/archive/3.3.0.zip)
 * Gazebo 2.2.x
 
 # .bashrc
