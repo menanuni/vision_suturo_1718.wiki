@@ -34,7 +34,6 @@ Add the following to your bashrc (or zshrc):
     * [msgs_suturo_1718](https://github.com/menanuni/msgs_suturo_1718)
 * Use "catkin build object_detection" to build the message dependencies beforehand.
 * Use "catkin build" to build everything else as well.
-* Make sure you are in /vision when starting the node if you want to load classifier savefiles.
 
 At this point, you should be good to go.
 
